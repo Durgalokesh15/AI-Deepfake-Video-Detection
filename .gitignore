@@ -1,0 +1,18 @@
+
+__pycache__/
+*.py[cod]
+
+venv/
+env/
+.venv/
+
+.idea/
+.vscode/
+
+*.log
+.DS_Store
+
+# Exclude uploaded videos
+static/videos/*.mp4
+!static/videos/.gitkeep
+    
